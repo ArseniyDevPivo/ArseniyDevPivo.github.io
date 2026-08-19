@@ -20,10 +20,6 @@
         <span class="brand-name">ARSENIY<br>PIVOVAROV</span>
       </a>
       <div class="topbar-actions">
-        <a class="availability" href="https://t.me/arseniy_pivovarov" target="_blank" rel="noreferrer">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span data-i18n="available">Открыт к проектам</span>
-        </a>
         <div class="lang-switch" role="group" aria-label="Выбор языка">
           <button class="lang-button is-active" type="button" data-lang="ru" aria-pressed="true">RU</button>
           <span aria-hidden="true">/</span>
@@ -39,20 +35,12 @@
           <h1 id="hero-title"><span data-i18n="heroLineOne">Цифровые продукты</span><br><em data-i18n="heroLineTwo">с ясной логикой.</em></h1>
           <p class="hero-description" data-i18n="heroDescription">Создаю Telegram-ботов, веб-приложения и сайты. Вникаю в задачу, собираю рабочее решение и проверяю его до передачи.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="https://t.me/arseniy_pivovarov" target="_blank" rel="noreferrer">
-              <span data-i18n="telegramButton">Написать в Telegram</span><span aria-hidden="true">↗</span>
-            </a>
-            <a class="text-link" href="#services"><span data-i18n="viewServices">Смотреть услуги</span><span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-        <div class="hero-aside" aria-label="Профиль специалиста">
-          <div class="portrait-placeholder">AP</div>
-          <div class="hero-aside-caption">
-            <span data-i18n="basedIn">Разработка из России</span>
-            <span>© 2026</span>
+            <a class="text-link" href="#services" aria-label="Перейти к разделу услуг"><span data-i18n="viewServices">Смотреть услуги</span><span aria-hidden="true">↓</span></a>
           </div>
         </div>
       </section>
+
+      <div class="page-line" aria-hidden="true"></div>
 
       <section class="intro section-grid" aria-labelledby="about-title">
         <div class="section-label"><span>01</span><span data-i18n="aboutLabel">Обо мне</span></div>
@@ -62,7 +50,7 @@
         </div>
       </section>
 
-      <section class="services section-grid" id="services" aria-labelledby="services-title">
+      <section class="services section-grid" id="services" tabindex="-1" aria-labelledby="services-title">
         <div class="section-label"><span>02</span><span data-i18n="servicesLabel">Услуги</span></div>
         <div class="services-content">
           <h2 id="services-title" class="sr-only" data-i18n="servicesTitle">Что я делаю</h2>
@@ -79,12 +67,11 @@
           <article class="service-item">
             <span class="service-number">03</span>
             <div><h3 data-i18n="serviceThreeTitle">Сайты</h3><p data-i18n="serviceThreeText">Строгие и понятные страницы, которые помогают рассказать о продукте.</p></div>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+            <a class="service-arrow" href="https://arseniydevpivo.github.io/" target="_blank" rel="noreferrer" aria-label="Открыть пример сайта">↗</a>
           </article>
           <article class="service-item">
             <span class="service-number">04</span>
             <div><h3 data-i18n="serviceFourTitle">QA-тестирование</h3><p data-i18n="serviceFourText">Проверка сценариев, интерфейса, адаптивности и критичных пользовательских путей.</p></div>
-            <span class="service-arrow" aria-hidden="true">↗</span>
           </article>
         </div>
       </section>

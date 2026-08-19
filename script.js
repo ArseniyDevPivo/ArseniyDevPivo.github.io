@@ -83,5 +83,16 @@ languageButtons.forEach((button) => {
   button.addEventListener('click', () => setLanguage(button.dataset.lang));
 });
 
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    const target = document.querySelector(link.getAttribute('href'));
+    if (!target) return;
+
+    event.preventDefault();
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    window.setTimeout(() => target.focus({ preventScroll: true }), 500);
+  });
+});
+
 const savedLanguage = localStorage.getItem('site-language');
 if (savedLanguage && translations[savedLanguage]) setLanguage(savedLanguage);
